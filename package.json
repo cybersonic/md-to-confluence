@@ -1,6 +1,6 @@
 {
   "name": "md-confluence",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "A Node.js library to publish markdown files to Atlassian Confluence",
   "main": "src/index.js",
   "bin": {

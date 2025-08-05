@@ -1,4 +1,4 @@
-# MD2Confluence CLI
+# md-confluence
 
 A Node.js library and CLI tool to publish markdown files to Atlassian Confluence.
 
@@ -15,12 +15,12 @@ A Node.js library and CLI tool to publish markdown files to Atlassian Confluence
 
 ### Global Installation (CLI usage)
 ```bash
-npm install -g md2confluence-cli
+npm install -g md-confluence
 ```
 
 ### Local Installation (library usage)
 ```bash
-npm install md2confluence-cli
+npm install md-confluence
 ```
 
 ## CLI Usage
@@ -39,27 +39,27 @@ export CONFLUENCE_URL="https://your-company.atlassian.net"
 
 #### Publish multiple pages using default pages.json
 ```bash
-md2confluence
+md-confluence
 ```
 
 #### Publish multiple pages using custom config file
 ```bash
-md2confluence --config pages.json
+md-confluence --config pages.json
 ```
 
 #### Publish single file
 ```bash
-md2confluence --file README.md --page-id 123456789
+md-confluence --file README.md --page-id 123456789
 ```
 
 #### Use custom Confluence URL
 ```bash
-md2confluence --url https://mycompany.atlassian.net
+md-confluence --url https://mycompany.atlassian.net
 ```
 
 #### Show help
 ```bash
-md2confluence --help
+md-confluence --help
 ```
 
 ### Configuration File Format
@@ -79,7 +79,7 @@ Create a `pages.json` file mapping Confluence page IDs to markdown files:
 ### Basic Example
 
 ```javascript
-import { ConfluenceConfig, publishMarkdownToConfluence } from 'md2confluence-cli';
+import { ConfluenceConfig, publishMarkdownToConfluence } from 'md-confluence';
 
 const config = new ConfluenceConfig({
   userEmail: 'your-email@company.com',
@@ -100,7 +100,7 @@ console.log(result);
 ### Publish Multiple Pages
 
 ```javascript
-import { ConfluenceConfig, publishMultiplePages } from 'md2confluence-cli';
+import { ConfluenceConfig, publishMultiplePages } from 'md-confluence';
 
 const config = new ConfluenceConfig({
   userEmail: 'your-email@company.com',
@@ -120,7 +120,7 @@ console.log(results);
 ### Convert Markdown Only
 
 ```javascript
-import { convertMarkdownToConfluence } from 'md2confluence-cli';
+import { convertMarkdownToConfluence } from 'md-confluence';
 
 const markdownContent = '# Title\n\nSome content';
 const { title, html } = convertMarkdownToConfluence(markdownContent);
