@@ -1,15 +1,15 @@
 {
-  "name": "md-to-confluence",
+  "name": "md-confluence",
   "version": "1.0.0",
   "description": "A Node.js library to publish markdown files to Atlassian Confluence",
   "main": "src/index.js",
+  "bin": {
+    "md-confluence": "src/cli.js"
+  },
   "type": "module",
   "scripts": {
-    "test": "jest",
-    "test:watch": "jest --watch",
-    "test:coverage": "jest --coverage",
-    "lint": "eslint src/ test/",
-    "lint:fix": "eslint src/ test/ --fix"
+    "start": "node src/cli.js",
+    "help": "node src/cli.js --help"
   },
   "keywords": [
     "markdown",
@@ -25,23 +25,15 @@
     "marked": "^9.1.6",
     "node-fetch": "^3.3.2"
   },
-  "devDependencies": {
-    "jest": "^29.7.0",
-    "eslint": "^8.57.0",
-    "@babel/core": "^7.23.7",
-    "@babel/preset-env": "^7.23.8",
-    "babel-jest": "^29.7.0",
-    "jest-fetch-mock": "^3.0.3"
-  },
   "engines": {
     "node": ">=16.0.0"
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/markdrew/md-to-confluence.git"
+    "url": "git+https://github.com/cybersonic/md-confluence.git"
   },
   "bugs": {
-    "url": "https://github.com/markdrew/md-to-confluence/issues"
+    "url": "https://github.com/cybersonic/md-confluence/issues"
   },
-  "homepage": "https://github.com/markdrew/md-to-confluence#readme"
+  "homepage": "https://github.com/cybersonic/md-confluence#readme"
 }

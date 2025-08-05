@@ -1,0 +1,29 @@
+# Git
+.git/
+.gitignore
+
+# Development files
+.env
+.env.example
+pages.json.example
+
+# Logs
+*.log
+npm-debug.log*
+
+# Coverage directory used by tools like istanbul
+coverage/
+
+# node_modules is excluded by default
+
+# macOS
+.DS_Store
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Test files
+test/
